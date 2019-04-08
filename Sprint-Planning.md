@@ -12,4 +12,4 @@ User Stories for the sprint were decided upon.
 
 5. As a programmer, I want to be able to let people signup via email rather than automatically signing up so the authentication can be more formal and organized.
 
-![](https://ibb.co/kXw3vGn)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/w4PJjdH/chart.png" alt="chart" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free image hosting</a><br />
