@@ -8,6 +8,6 @@ User Stories for the sprint were decided upon.
 
 3. As a programmer, I want to make separate register and login pages so users can sign in without using their Google account so that users are more encouraged to register.
 
-4. As a social media user, I want to have a clear and concise so I can access what my friends have posted more easily.
+4. As a social media user, I want to have a clear and concise platform so I can access what my friends have posted more easily.
 
 5. As a programmer, I want to be able to let people signup via email rather than automatically signing up so the authentication can be more formal and organized.
