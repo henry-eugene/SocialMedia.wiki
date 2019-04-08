@@ -6,4 +6,8 @@ User Stories for the sprint were decided upon.
 
 2. As a team member, I want my website to look modern and niche so that it attracts more users of our target group: young adults and aspiring teenagers.
 
-3. As a programmer, I want to make separate register and login pages so users can sign in without using their google account so that users are more encouraged to register.
+3. As a programmer, I want to make separate register and login pages so users can sign in without using their Google account so that users are more encouraged to register.
+
+4. As a social media user, I want to have a clear and concise so I can access what my friends have posted more easily.
+
+5. As a programmer, I want to be able to let people signup via email rather than automatically signing up so the authentication can be more formal and organized.
