@@ -1,4 +1,4 @@
-# Sprint 1 - Planning
+Sprint 1 - Planning
 
 User Stories for the sprint were decided upon.
 
@@ -11,3 +11,5 @@ User Stories for the sprint were decided upon.
 4. As a social media user, I want to have a clear and concise platform so I can access what my friends have posted more easily.
 
 5. As a programmer, I want to be able to let people signup via email rather than automatically signing up so the authentication can be more formal and organized.
+
+![](https://ibb.co/kXw3vGn)
