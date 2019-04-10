@@ -14,4 +14,4 @@ User Stories for the sprint were decided upon.
 
 6. As a social media user, I want to be able to see how long ago a post was sent so that I easily organize the posts and see how late I am to someone's post.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/w4PJjdH/chart.png" alt="chart" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free image hosting</a><br />
+<a><img src="https://i.ibb.co/w4PJjdH/chart.png" alt="chart" border="0"></a>
