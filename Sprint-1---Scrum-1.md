@@ -14,6 +14,5 @@ As a social media user, I want to be able to send my posts in the form of online
 
 As a programmer, I want to be able to let people signup via email rather than automatically signing up so the authentication can be more formal and organized.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/YPrPKH8/Burndown-Chart-After-Sixth-Scrum.png" alt="Burndown-Chart-After-Sixth-Scrum" border="0"></a><br /><a target='_blank' href='https://freeonlinedice.com/'>dice roll game</a><br /><a href="https://ibb.co/NrM1m8J"><img src="https://i.ibb.co/G9qstK8/scrum1.jpg" alt="scrum1" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>image hosting</a><br />
-
+<a href="https://ibb.co/NrM1m8J"><img src="https://i.ibb.co/G9qstK8/scrum1.jpg" alt="scrum1" border="0"></a><br /><a target='_blank' href='https://freeonlinedice.com/'>virtual 20 sided dice</a><br />
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/zJVqkx9/chart-2.png" alt="chart-2" border="0"></a>
