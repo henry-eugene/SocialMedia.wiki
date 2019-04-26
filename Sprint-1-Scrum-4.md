@@ -9,4 +9,4 @@ Switched the firebase authentication to email and password. Looking to implement
 Completed User Stories:
 As a social media user, I want to be able to see how long ago a post was sent so that I easily organize the posts and see how late I am to someone's post.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/8dRxY2K/Burndown-Chart-After-Fourth-Scrum.png" alt="Burndown-Chart-After-Fourth-Scrum" border="0"></a><br /><a target='_blank' href='https://freeonlinedice.com/'>dice roll game</a><br />
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/8dRxY2K/Burndown-Chart-After-Fourth-Scrum.png" alt="Burndown-Chart-After-Fourth-Scrum" border="0"></a>
