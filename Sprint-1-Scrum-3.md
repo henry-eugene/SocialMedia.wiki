@@ -1,8 +1,8 @@
 Objectives:
 
-Henry: Add a colour wheel to the drawing feature so that users can change colours when they draw on the canvas, allowing users to communicate more of their ideas in a visual way.
+Henry: Added a colour wheel to the drawing feature so that users can change colours when they draw on the canvas, allowing users to communicate more of their ideas in a visual way.
 
-Eugene: Polish the sign in page, work on CSS and organization of home page. Make additional bug fixes.
+Eugene: Polished the sign in page, work on CSS and organization of home page. Make additional bug fixes.
 
 
 Completed User Stories:
