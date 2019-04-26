@@ -8,4 +8,4 @@ Decided on the overall theme for the website (fonts, colours, format, etc inspir
 Completed User Stories:
 As a team member, I want my website to look modern and niche so that it attracts more users of our target group: young adults and aspiring teenagers.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/wr38mbs/Burndown-Chart-After-Fifth-Scrum.png" alt="Burndown-Chart-After-Fifth-Scrum" border="0"></a><br /><a target='_blank' href='https://freeonlinedice.com/'>dice roll game</a><br />
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/wr38mbs/Burndown-Chart-After-Fifth-Scrum.png" alt="Burndown-Chart-After-Fifth-Scrum" border="0"></a>
