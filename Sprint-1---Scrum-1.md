@@ -11,7 +11,9 @@ Eugene:
        * Worked on CSS for sign in page and fixed small bugs.
 
 Completed User Stories:
+
 As a social media user, I want to be able to send my posts in the form of online drawings so that I have a more creative outlet to express myself.
+
 As a programmer, I want to be able to let people signup via email rather than automatically signing up so the authentication can be more formal and organized.
 
 
