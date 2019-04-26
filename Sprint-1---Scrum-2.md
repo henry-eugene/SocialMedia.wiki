@@ -1,5 +1,4 @@
 # Scrum 2.
-Standup Meeting:
 <a href="https://ibb.co/sK9G9w0"><img src="https://i.ibb.co/sK9G9w0/20190426-103954.jpg" alt="20190426-103954" border="0"></a> <br>
 Objectives:
 
