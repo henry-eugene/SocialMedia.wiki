@@ -1,5 +1,3 @@
-Standup Meeting Photo
-
 Objectives:
 
 Henry:
