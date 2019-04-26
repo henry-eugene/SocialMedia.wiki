@@ -14,4 +14,4 @@ Completed User Stories:
 As a programmer, I want to make separate register and login pages so users can sign in without using their Google account so that users are more encouraged to register.
 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/2NBxmcd/Burndown-Chart-After-Second-Scrum.png" alt="Burndown-Chart-After-Second-Scrum" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free image hosting</a><br />
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/2NBxmcd/Burndown-Chart-After-Second-Scrum.png" alt="Burndown-Chart-After-Second-Scrum" border="0"></a>
