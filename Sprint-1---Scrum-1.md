@@ -10,3 +10,4 @@ Eugene:
 * Added in new sign in page so that users have a different way to login.
        * Worked on CSS for sign in page and fixed small bugs.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zJVqkx9/chart-2.png" alt="chart-2" border="0"></a>
