@@ -1,13 +1,14 @@
 Objectives:
 
-Henry: Added in canvas drawer, now users can draw an image onto a canvas and upload it in their post. Looking to add color wheel so that users can change the colour that they are drawing with. Fixed small bugs and refactored code to increase efficiency.
+Henry: 
+Started working on making "tunnels" where people can create communities and talk about specific topics within those communities. Didn't have the most time so didn't get the whole thing done but have a good idea of what to do next. Fixed some bugs in the index page and upgraded the signup page to look more professional.
 
-Eugene: Switched the firebase authentication to email and password. Looking to implement a sign in page and have already done the majority of it. Worked on CSS for sign in page and home page. Small bug fixes.
+Eugene:
+Started helping Henry code the "tunnels" where people can create a community. Finished making the site so that all the posts can be filtered chronologically. 
 
 Completed User Stories:
 
-As a social media user, I want to be able to send my posts in the form of online drawings so that I have a more creative outlet to express myself.
+As a social media user, I want to be able to sort posts in chronological order, most liked, or even category.
 
-As a programmer, I want to be able to let people signup via email rather than automatically signing up so the authentication can be more formal and organized.
 
-scrum1 chart-2
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Yb1Znnq/Burndown-Chart-After-Scrum-Five.png" alt="Burndown-Chart-After-Scrum-Five" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free picture upload</a><br />
