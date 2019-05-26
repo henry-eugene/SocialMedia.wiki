@@ -13,4 +13,4 @@ As a coder, I want to implement a professional signup page so that users can man
 
 As a programmer, I want to be able to like posts so that I can share my opinion.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/17ZDnX1/Burndown-Chart-After-Scrum-One.png" alt="Burndown-Chart-After-Scrum-One" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free picture upload</a><br />
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/HVBZdQ9/Burndown-Chart-After-Scrum-Two.png" alt="Burndown-Chart-After-Scrum-Two" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free picture upload</a><br />
