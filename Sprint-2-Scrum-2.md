@@ -7,6 +7,7 @@ Eugene:
 Finished the profile page so that the users' information is automatically retrieved and posted from Firebase. Also added to option to change the information permanently. Starting to look into filtering posts and adding a search bar so users can search through all of the content. 
 
 User Stories Completed: 
+
 As a website coder, I want to implement a profile page that retrieves the user's info from firebase so that the user can see and edit their profile easily.
 
 As a coder, I want to implement a professional signup page so that users can manually input their information and add their own profile picture, email, and password.
