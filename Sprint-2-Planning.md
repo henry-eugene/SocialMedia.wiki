@@ -2,12 +2,11 @@ Sprint 2 - Planning
 
 User Stories for the sprint were decided upon.
 
-1. As a website coder, I want to implement a profile page that retrieves the user's info from firebase so that the user does not have to manually implement their information.
-2. As a social media user, I want to allow users to edit their own information and biography so that the user can have more freedom while using the service.
-3. As a coder, I want to implement a signup page so that users can manually input their information and 
-Allow different sorting options
-By most voted, chronological, category
-Finishing up the voting system
+1. As a website coder, I want to implement a profile page that retrieves the user's info from firebase so that the user can see and edit their profile easily.
+2. As a coder, I want to implement a professional signup page so that users can manually input their information and add their own profile picture, email, and password.
+3. As a programmer, I want to be able to like posts so that I can share my opinion.
+4. As a social media user, I want to be able to sort posts in chronological order, most liked, or even category.
+5. As a social media user, I want to be able to add and accept followers so I can privately message friends.
 Implement “tunnels” as categories where people can discuss whatever they want about them
 
 
