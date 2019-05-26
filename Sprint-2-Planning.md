@@ -12,4 +12,4 @@ User Stories for the sprint were decided upon.
 8. As a social media user, I want “tunnels” as categories where people can discuss whatever they want about them.
 9. As a coder, I want to make an about page that recognizes the creators of the website so the audience can know who made it. 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/6ZGv0CZ/Burndown-Chart-After-Sixth-Scrum-1.png" alt="Burndown-Chart-After-Sixth-Scrum-1" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free picture upload</a><br />
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/7zMCMyF/Burndown-Chart-After-Sprint-Planning.png" alt="Burndown-Chart-After-Sprint-Planning" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free picture upload</a><br />
