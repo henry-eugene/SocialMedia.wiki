@@ -1,13 +1,11 @@
 Objectives:
 
-Henry: Added in canvas drawer, now users can draw an image onto a canvas and upload it in their post. Looking to add color wheel so that users can change the colour that they are drawing with. Fixed small bugs and refactored code to increase efficiency.
+Henry: 
+Finished adding the "tunnels" though they are very basic. Put some last minute touches on the CSS of every page and found a few bugs to fix. 
 
-Eugene: Switched the firebase authentication to email and password. Looking to implement a sign in page and have already done the majority of it. Worked on CSS for sign in page and home page. Small bug fixes.
+Eugene:
+Helped find and fix some bugs for the "tunnels". Added some CSS and made sure that every page was working correctly. 
 
 Completed User Stories:
 
-As a social media user, I want to be able to send my posts in the form of online drawings so that I have a more creative outlet to express myself.
-
-As a programmer, I want to be able to let people signup via email rather than automatically signing up so the authentication can be more formal and organized.
-
-scrum1 chart-2
+As a social media user, I want “tunnels” as categories/tags where people can discuss whatever they want about specific topics.
